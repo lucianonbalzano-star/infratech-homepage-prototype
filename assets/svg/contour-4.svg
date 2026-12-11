@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="958" height="1127.56" viewBox="0 0 958 1127.56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Outer growth contour" opacity="0.15" filter="url(#filter0_i_0_20)">
+<path d="M479 0C159.667 0 0 178.584 0 512.289V598.322C0 948.973 145.152 1127.56 479 1127.56C815.268 1127.56 958 948.973 958 598.322V512.289C958 178.584 798.333 0 479 0Z" fill="white" fill-opacity="0.01"/>
+</g>
+<defs>
+<filter id="filter0_i_0_20" x="0" y="0" width="958" height="1127.56" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="20.135"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_20"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="631.602" height="688.827" viewBox="0 0 631.602 688.827" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Middle growth contour" opacity="0.3" filter="url(#filter0_i_0_16)">
+<path d="M316.306 0C104.088 0 0 111.101 0 353.504C0 588.836 100.046 688.827 316.306 688.827C531.556 688.827 631.602 588.836 631.602 353.504C631.602 111.101 527.514 0 316.306 0Z" fill="white" fill-opacity="0.01"/>
+</g>
+<defs>
+<filter id="filter0_i_0_16" x="0" y="0" width="631.602" height="688.827" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="20.135"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_16"/>
+</filter>
+</defs>
+</svg>
