@@ -77,6 +77,7 @@
         c.style.transform = `translate3d(0,${y}px,0)`;
         c.style.clipPath = `inset(0 0 ${E - h}px 0 round ${14 * U}px)`;
         c.style.setProperty('--ex', ex.toFixed(3));
+        c.style.setProperty('--hid', (E - h).toFixed(1) + 'px');
         c.classList.toggle('is-open', ex > .5);
         y += h + G;
       });
